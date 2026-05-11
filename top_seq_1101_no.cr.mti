@@ -1,0 +1,29 @@
+{C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/seq_1101_no.v} {1 {vlog -work work -stats=none {C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/seq_1101_no.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module seq_1101_no
+
+Top level modules:
+	seq_1101_no
+
+} {} {}} {C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/bcd_2digit.v} {1 {vlog -work work -stats=none {C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/bcd_2digit.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module bcd_2digit
+
+Top level modules:
+	bcd_2digit
+
+} {} {}} {C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/clk_div.v} {1 {vlog -work work -stats=none {C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/clk_div.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module clk_div
+
+Top level modules:
+	clk_div
+
+} {} {}} {C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/testbench.v} {1 {vlog -work work -stats=none {C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/testbench.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module testbench
+
+Top level modules:
+	testbench
+
+} {} {}}

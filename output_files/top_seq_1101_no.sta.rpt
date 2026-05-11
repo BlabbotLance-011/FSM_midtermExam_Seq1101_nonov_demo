@@ -1,0 +1,563 @@
+Timing Analyzer report for top_seq_1101_no
+Tue May  5 10:27:30 2026
+Quartus Prime Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Fmax Summary
+  6. Setup Summary
+  7. Hold Summary
+  8. Recovery Summary
+  9. Removal Summary
+ 10. Minimum Pulse Width Summary
+ 11. Setup: 'clk_in'
+ 12. Setup: 'clk_div:divider|clk_out'
+ 13. Hold: 'clk_in'
+ 14. Hold: 'clk_div:divider|clk_out'
+ 15. Setup Transfers
+ 16. Hold Transfers
+ 17. Report TCCS
+ 18. Report RSKM
+ 19. Unconstrained Paths Summary
+ 20. Clock Status Summary
+ 21. Unconstrained Input Ports
+ 22. Unconstrained Output Ports
+ 23. Unconstrained Input Ports
+ 24. Unconstrained Output Ports
+ 25. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++---------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                         ;
++-----------------------+---------------------------------------------------------+
+; Quartus Prime Version ; Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition ;
+; Timing Analyzer       ; Legacy Timing Analyzer                                  ;
+; Revision Name         ; top_seq_1101_no                                         ;
+; Device Family         ; MAX II                                                  ;
+; Device Name           ; EPM240T100I5                                            ;
+; Timing Models         ; Final                                                   ;
+; Delay Model           ; Slow Model                                              ;
+; Rise/Fall Delays      ; Unavailable                                             ;
++-----------------------+---------------------------------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 16          ;
+; Maximum allowed            ; 16          ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 1           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
++----------------------------+-------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                                                           ;
++-------------------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+-----------------------------+
+; Clock Name              ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets                     ;
++-------------------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+-----------------------------+
+; clk_div:divider|clk_out ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { clk_div:divider|clk_out } ;
+; clk_in                  ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { clk_in }                  ;
++-------------------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+-----------------------------+
+
+
++---------------------------------------------------------------+
+; Fmax Summary                                                  ;
++------------+-----------------+-------------------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name              ; Note ;
++------------+-----------------+-------------------------+------+
+; 109.15 MHz ; 109.15 MHz      ; clk_in                  ;      ;
+; 368.46 MHz ; 368.46 MHz      ; clk_div:divider|clk_out ;      ;
++------------+-----------------+-------------------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++--------------------------------------------------+
+; Setup Summary                                    ;
++-------------------------+--------+---------------+
+; Clock                   ; Slack  ; End Point TNS ;
++-------------------------+--------+---------------+
+; clk_in                  ; -8.162 ; -236.627      ;
+; clk_div:divider|clk_out ; -1.714 ; -7.686        ;
++-------------------------+--------+---------------+
+
+
++--------------------------------------------------+
+; Hold Summary                                     ;
++-------------------------+--------+---------------+
+; Clock                   ; Slack  ; End Point TNS ;
++-------------------------+--------+---------------+
+; clk_in                  ; -1.816 ; -3.176        ;
+; clk_div:divider|clk_out ; 1.639  ; 0.000         ;
++-------------------------+--------+---------------+
+
+
+--------------------
+; Recovery Summary ;
+--------------------
+No paths to report.
+
+
+-------------------
+; Removal Summary ;
+-------------------
+No paths to report.
+
+
++--------------------------------------------------+
+; Minimum Pulse Width Summary                      ;
++-------------------------+--------+---------------+
+; Clock                   ; Slack  ; End Point TNS ;
++-------------------------+--------+---------------+
+; clk_in                  ; -2.289 ; -2.289        ;
+; clk_div:divider|clk_out ; 0.234  ; 0.000         ;
++-------------------------+--------+---------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------+
+; Setup: 'clk_in'                                                                                                                                ;
++--------+--------------------------------+--------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                      ; To Node                        ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+--------------------------------+--------------------------------+--------------+-------------+--------------+------------+------------+
+; -8.162 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[21] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.829      ;
+; -8.006 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[16] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.673      ;
+; -7.981 ; clk_div:divider|tick_count[31] ; clk_div:divider|clk_out        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.648      ;
+; -7.977 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[28] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.644      ;
+; -7.957 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[29] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.624      ;
+; -7.933 ; clk_div:divider|tick_count[11] ; clk_div:divider|clk_out        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.600      ;
+; -7.897 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[20] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.564      ;
+; -7.845 ; clk_div:divider|tick_count[31] ; clk_div:divider|tick_count[12] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.512      ;
+; -7.844 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[24] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.511      ;
+; -7.843 ; clk_div:divider|tick_count[31] ; clk_div:divider|tick_count[11] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.510      ;
+; -7.840 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[22] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.507      ;
+; -7.797 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[12] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.464      ;
+; -7.795 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[11] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.462      ;
+; -7.788 ; clk_div:divider|tick_count[8]  ; clk_div:divider|tick_count[21] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.455      ;
+; -7.777 ; clk_div:divider|tick_count[9]  ; clk_div:divider|clk_out        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.444      ;
+; -7.765 ; clk_div:divider|tick_count[7]  ; clk_div:divider|clk_out        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.432      ;
+; -7.716 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[19] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.383      ;
+; -7.714 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[18] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.381      ;
+; -7.680 ; clk_div:divider|tick_count[31] ; clk_div:divider|tick_count[13] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.347      ;
+; -7.669 ; clk_div:divider|tick_count[3]  ; clk_div:divider|tick_count[21] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.336      ;
+; -7.662 ; clk_div:divider|tick_count[12] ; clk_div:divider|clk_out        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.329      ;
+; -7.641 ; clk_div:divider|tick_count[9]  ; clk_div:divider|tick_count[12] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.308      ;
+; -7.639 ; clk_div:divider|tick_count[9]  ; clk_div:divider|tick_count[11] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.306      ;
+; -7.632 ; clk_div:divider|tick_count[8]  ; clk_div:divider|tick_count[16] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.299      ;
+; -7.632 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[13] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.299      ;
+; -7.629 ; clk_div:divider|tick_count[7]  ; clk_div:divider|tick_count[12] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.296      ;
+; -7.627 ; clk_div:divider|tick_count[7]  ; clk_div:divider|tick_count[11] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.294      ;
+; -7.605 ; clk_div:divider|tick_count[8]  ; clk_div:divider|tick_count[11] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.272      ;
+; -7.603 ; clk_div:divider|tick_count[8]  ; clk_div:divider|tick_count[28] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.270      ;
+; -7.583 ; clk_div:divider|tick_count[8]  ; clk_div:divider|tick_count[29] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.250      ;
+; -7.543 ; clk_div:divider|tick_count[7]  ; clk_div:divider|tick_count[21] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.210      ;
+; -7.526 ; clk_div:divider|tick_count[12] ; clk_div:divider|tick_count[12] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.193      ;
+; -7.524 ; clk_div:divider|tick_count[12] ; clk_div:divider|tick_count[11] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.191      ;
+; -7.523 ; clk_div:divider|tick_count[8]  ; clk_div:divider|tick_count[20] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.190      ;
+; -7.513 ; clk_div:divider|tick_count[3]  ; clk_div:divider|tick_count[16] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.180      ;
+; -7.509 ; clk_div:divider|tick_count[29] ; clk_div:divider|clk_out        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.176      ;
+; -7.496 ; clk_div:divider|tick_count[3]  ; clk_div:divider|tick_count[10] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.163      ;
+; -7.486 ; clk_div:divider|tick_count[3]  ; clk_div:divider|tick_count[11] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.153      ;
+; -7.484 ; clk_div:divider|tick_count[3]  ; clk_div:divider|tick_count[28] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.151      ;
+; -7.476 ; clk_div:divider|tick_count[9]  ; clk_div:divider|tick_count[13] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.143      ;
+; -7.470 ; clk_div:divider|tick_count[8]  ; clk_div:divider|tick_count[24] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.137      ;
+; -7.466 ; clk_div:divider|tick_count[8]  ; clk_div:divider|tick_count[22] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.133      ;
+; -7.464 ; clk_div:divider|tick_count[7]  ; clk_div:divider|tick_count[13] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.131      ;
+; -7.464 ; clk_div:divider|tick_count[3]  ; clk_div:divider|tick_count[29] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.131      ;
+; -7.446 ; clk_div:divider|tick_count[30] ; clk_div:divider|clk_out        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.113      ;
+; -7.439 ; clk_div:divider|tick_count[16] ; clk_div:divider|clk_out        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.106      ;
+; -7.404 ; clk_div:divider|tick_count[3]  ; clk_div:divider|tick_count[20] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.071      ;
+; -7.396 ; clk_div:divider|tick_count[31] ; clk_div:divider|clk_led        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.063      ;
+; -7.387 ; clk_div:divider|tick_count[7]  ; clk_div:divider|tick_count[16] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.054      ;
+; -7.373 ; clk_div:divider|tick_count[29] ; clk_div:divider|tick_count[12] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.040      ;
+; -7.371 ; clk_div:divider|tick_count[29] ; clk_div:divider|tick_count[11] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.038      ;
+; -7.370 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[25] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.037      ;
+; -7.367 ; clk_div:divider|tick_count[13] ; clk_div:divider|clk_out        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.034      ;
+; -7.364 ; clk_div:divider|tick_count[31] ; clk_div:divider|tick_count[22] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.031      ;
+; -7.363 ; clk_div:divider|tick_count[31] ; clk_div:divider|tick_count[20] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.030      ;
+; -7.361 ; clk_div:divider|tick_count[12] ; clk_div:divider|tick_count[13] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.028      ;
+; -7.359 ; clk_div:divider|tick_count[31] ; clk_div:divider|tick_count[16] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.026      ;
+; -7.358 ; clk_div:divider|tick_count[7]  ; clk_div:divider|tick_count[28] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.025      ;
+; -7.357 ; clk_div:divider|tick_count[31] ; clk_div:divider|tick_count[24] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.024      ;
+; -7.355 ; clk_div:divider|tick_count[31] ; clk_div:divider|tick_count[21] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.022      ;
+; -7.354 ; clk_div:divider|tick_count[31] ; clk_div:divider|tick_count[14] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.021      ;
+; -7.351 ; clk_div:divider|tick_count[3]  ; clk_div:divider|tick_count[24] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.018      ;
+; -7.348 ; clk_div:divider|tick_count[11] ; clk_div:divider|clk_led        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.015      ;
+; -7.347 ; clk_div:divider|tick_count[3]  ; clk_div:divider|tick_count[22] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.014      ;
+; -7.342 ; clk_div:divider|tick_count[8]  ; clk_div:divider|tick_count[19] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.009      ;
+; -7.340 ; clk_div:divider|tick_count[8]  ; clk_div:divider|tick_count[18] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.007      ;
+; -7.338 ; clk_div:divider|tick_count[7]  ; clk_div:divider|tick_count[29] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.005      ;
+; -7.336 ; clk_div:divider|tick_count[3]  ; clk_div:divider|clk_out        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 8.003      ;
+; -7.327 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[23] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.994      ;
+; -7.310 ; clk_div:divider|tick_count[30] ; clk_div:divider|tick_count[12] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.977      ;
+; -7.308 ; clk_div:divider|tick_count[30] ; clk_div:divider|tick_count[11] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.975      ;
+; -7.306 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[14] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.973      ;
+; -7.303 ; clk_div:divider|tick_count[16] ; clk_div:divider|tick_count[12] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.970      ;
+; -7.301 ; clk_div:divider|tick_count[16] ; clk_div:divider|tick_count[11] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.968      ;
+; -7.278 ; clk_div:divider|tick_count[7]  ; clk_div:divider|tick_count[20] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.945      ;
+; -7.253 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[17] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.920      ;
+; -7.250 ; clk_div:divider|tick_count[12] ; clk_div:divider|tick_count[21] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.917      ;
+; -7.231 ; clk_div:divider|tick_count[13] ; clk_div:divider|tick_count[12] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.898      ;
+; -7.229 ; clk_div:divider|tick_count[13] ; clk_div:divider|tick_count[11] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.896      ;
+; -7.225 ; clk_div:divider|tick_count[7]  ; clk_div:divider|tick_count[24] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.892      ;
+; -7.225 ; clk_div:divider|tick_count[14] ; clk_div:divider|clk_out        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.892      ;
+; -7.223 ; clk_div:divider|tick_count[3]  ; clk_div:divider|tick_count[19] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.890      ;
+; -7.221 ; clk_div:divider|tick_count[7]  ; clk_div:divider|tick_count[22] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.888      ;
+; -7.221 ; clk_div:divider|tick_count[3]  ; clk_div:divider|tick_count[18] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.888      ;
+; -7.213 ; clk_div:divider|tick_count[9]  ; clk_div:divider|tick_count[21] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.880      ;
+; -7.211 ; clk_div:divider|tick_count[31] ; clk_div:divider|tick_count[6]  ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.878      ;
+; -7.208 ; clk_div:divider|tick_count[29] ; clk_div:divider|tick_count[13] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.875      ;
+; -7.200 ; clk_div:divider|tick_count[3]  ; clk_div:divider|tick_count[12] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.867      ;
+; -7.192 ; clk_div:divider|tick_count[9]  ; clk_div:divider|clk_led        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.859      ;
+; -7.181 ; clk_div:divider|tick_count[8]  ; clk_div:divider|tick_count[10] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.848      ;
+; -7.180 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[27] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.847      ;
+; -7.180 ; clk_div:divider|tick_count[7]  ; clk_div:divider|clk_led        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.847      ;
+; -7.168 ; clk_div:divider|tick_count[27] ; clk_div:divider|clk_out        ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.835      ;
+; -7.163 ; clk_div:divider|tick_count[11] ; clk_div:divider|tick_count[6]  ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.830      ;
+; -7.160 ; clk_div:divider|tick_count[9]  ; clk_div:divider|tick_count[22] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.827      ;
+; -7.159 ; clk_div:divider|tick_count[9]  ; clk_div:divider|tick_count[20] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.826      ;
+; -7.155 ; clk_div:divider|tick_count[9]  ; clk_div:divider|tick_count[16] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.822      ;
+; -7.153 ; clk_div:divider|tick_count[9]  ; clk_div:divider|tick_count[24] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.820      ;
+; -7.150 ; clk_div:divider|tick_count[9]  ; clk_div:divider|tick_count[14] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.817      ;
+; -7.145 ; clk_div:divider|tick_count[30] ; clk_div:divider|tick_count[13] ; clk_in       ; clk_in      ; 1.000        ; 0.000      ; 7.812      ;
++--------+--------------------------------+--------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Setup: 'clk_div:divider|clk_out'                                                                                                                                              ;
++--------+------------------------------------+------------------------------------+-------------------------+-------------------------+--------------+------------+------------+
+; Slack  ; From Node                          ; To Node                            ; Launch Clock            ; Latch Clock             ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------------------------------+------------------------------------+-------------------------+-------------------------+--------------+------------+------------+
+; -1.714 ; seq_1101_no:sequential|currState~2 ; seq_1101_no:sequential|currState~0 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 1.000        ; 0.000      ; 2.381      ;
+; -1.696 ; seq_1101_no:sequential|currState~4 ; seq_1101_no:sequential|currState~1 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 1.000        ; 0.000      ; 2.363      ;
+; -1.518 ; seq_1101_no:sequential|currState~1 ; seq_1101_no:sequential|currState~4 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 1.000        ; 0.000      ; 2.185      ;
+; -1.517 ; seq_1101_no:sequential|currState~1 ; seq_1101_no:sequential|currState~0 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 1.000        ; 0.000      ; 2.184      ;
+; -1.511 ; seq_1101_no:sequential|currState~1 ; seq_1101_no:sequential|currState~2 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 1.000        ; 0.000      ; 2.178      ;
+; -1.509 ; seq_1101_no:sequential|out         ; seq_1101_no:sequential|currState~1 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 1.000        ; 0.000      ; 2.176      ;
+; -1.247 ; seq_1101_no:sequential|currState~2 ; seq_1101_no:sequential|out         ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 1.000        ; 0.000      ; 1.914      ;
+; -1.242 ; seq_1101_no:sequential|currState~2 ; seq_1101_no:sequential|currState~1 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 1.000        ; 0.000      ; 1.909      ;
+; -1.193 ; seq_1101_no:sequential|currState~0 ; seq_1101_no:sequential|currState~0 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 1.000        ; 0.000      ; 1.860      ;
++--------+------------------------------------+------------------------------------+-------------------------+-------------------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Hold: 'clk_in'                                                                                                                                            ;
++--------+--------------------------------+--------------------------------+-------------------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                      ; To Node                        ; Launch Clock            ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+--------------------------------+--------------------------------+-------------------------+-------------+--------------+------------+------------+
+; -1.816 ; clk_div:divider|clk_out        ; clk_div:divider|clk_out        ; clk_div:divider|clk_out ; clk_in      ; 0.000        ; 3.348      ; 2.129      ;
+; -1.360 ; clk_div:divider|clk_out        ; clk_div:divider|clk_led        ; clk_div:divider|clk_out ; clk_in      ; 0.000        ; 3.348      ; 2.585      ;
+; -1.316 ; clk_div:divider|clk_out        ; clk_div:divider|clk_out        ; clk_div:divider|clk_out ; clk_in      ; -0.500       ; 3.348      ; 2.129      ;
+; -0.860 ; clk_div:divider|clk_out        ; clk_div:divider|clk_led        ; clk_div:divider|clk_out ; clk_in      ; -0.500       ; 3.348      ; 2.585      ;
+; 2.844  ; clk_div:divider|tick_count[2]  ; clk_div:divider|tick_count[2]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 3.065      ;
+; 2.847  ; clk_div:divider|tick_count[1]  ; clk_div:divider|tick_count[1]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 3.068      ;
+; 2.849  ; clk_div:divider|tick_count[31] ; clk_div:divider|tick_count[31] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 3.070      ;
+; 2.850  ; clk_div:divider|tick_count[30] ; clk_div:divider|tick_count[30] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 3.071      ;
+; 3.000  ; clk_div:divider|tick_count[26] ; clk_div:divider|tick_count[26] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 3.221      ;
+; 3.653  ; clk_div:divider|tick_count[1]  ; clk_div:divider|tick_count[2]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 3.874      ;
+; 3.790  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[18] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.011      ;
+; 3.798  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[19] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.019      ;
+; 3.886  ; clk_div:divider|tick_count[30] ; clk_div:divider|tick_count[31] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.107      ;
+; 3.895  ; clk_div:divider|tick_count[13] ; clk_div:divider|tick_count[13] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.116      ;
+; 3.921  ; clk_div:divider|tick_count[19] ; clk_div:divider|tick_count[18] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.142      ;
+; 3.929  ; clk_div:divider|tick_count[19] ; clk_div:divider|tick_count[19] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.150      ;
+; 3.957  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[6]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.178      ;
+; 4.057  ; clk_div:divider|tick_count[27] ; clk_div:divider|tick_count[27] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.278      ;
+; 4.072  ; clk_div:divider|tick_count[18] ; clk_div:divider|tick_count[18] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.293      ;
+; 4.080  ; clk_div:divider|tick_count[18] ; clk_div:divider|tick_count[19] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.301      ;
+; 4.088  ; clk_div:divider|tick_count[19] ; clk_div:divider|tick_count[6]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.309      ;
+; 4.100  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[14] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.321      ;
+; 4.101  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[21] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.322      ;
+; 4.103  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[24] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.324      ;
+; 4.105  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[16] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.326      ;
+; 4.109  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[20] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.330      ;
+; 4.110  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[22] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.331      ;
+; 4.115  ; clk_div:divider|tick_count[26] ; clk_div:divider|tick_count[27] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.336      ;
+; 4.142  ; clk_div:divider|tick_count[0]  ; clk_div:divider|clk_led        ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.363      ;
+; 4.174  ; clk_div:divider|tick_count[6]  ; clk_div:divider|tick_count[6]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.395      ;
+; 4.184  ; clk_div:divider|tick_count[5]  ; clk_div:divider|tick_count[5]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.405      ;
+; 4.193  ; clk_div:divider|tick_count[26] ; clk_div:divider|tick_count[30] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.414      ;
+; 4.231  ; clk_div:divider|tick_count[19] ; clk_div:divider|tick_count[14] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.452      ;
+; 4.232  ; clk_div:divider|tick_count[19] ; clk_div:divider|tick_count[21] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.453      ;
+; 4.234  ; clk_div:divider|tick_count[19] ; clk_div:divider|tick_count[24] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.455      ;
+; 4.236  ; clk_div:divider|tick_count[19] ; clk_div:divider|tick_count[16] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.457      ;
+; 4.239  ; clk_div:divider|tick_count[18] ; clk_div:divider|tick_count[6]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.460      ;
+; 4.240  ; clk_div:divider|tick_count[19] ; clk_div:divider|tick_count[20] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.461      ;
+; 4.241  ; clk_div:divider|tick_count[19] ; clk_div:divider|tick_count[22] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.462      ;
+; 4.273  ; clk_div:divider|tick_count[19] ; clk_div:divider|clk_led        ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.494      ;
+; 4.317  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[0]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.538      ;
+; 4.382  ; clk_div:divider|tick_count[18] ; clk_div:divider|tick_count[14] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.603      ;
+; 4.383  ; clk_div:divider|tick_count[18] ; clk_div:divider|tick_count[21] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.604      ;
+; 4.385  ; clk_div:divider|tick_count[18] ; clk_div:divider|tick_count[24] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.606      ;
+; 4.387  ; clk_div:divider|tick_count[18] ; clk_div:divider|tick_count[16] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.608      ;
+; 4.391  ; clk_div:divider|tick_count[18] ; clk_div:divider|tick_count[20] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.612      ;
+; 4.392  ; clk_div:divider|tick_count[18] ; clk_div:divider|tick_count[22] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.613      ;
+; 4.412  ; clk_div:divider|tick_count[25] ; clk_div:divider|tick_count[18] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.633      ;
+; 4.420  ; clk_div:divider|tick_count[25] ; clk_div:divider|tick_count[19] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.641      ;
+; 4.424  ; clk_div:divider|tick_count[18] ; clk_div:divider|clk_led        ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.645      ;
+; 4.426  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[13] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.647      ;
+; 4.463  ; clk_div:divider|tick_count[26] ; clk_div:divider|tick_count[31] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.684      ;
+; 4.522  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[2]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.743      ;
+; 4.523  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[1]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.744      ;
+; 4.557  ; clk_div:divider|tick_count[19] ; clk_div:divider|tick_count[13] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.778      ;
+; 4.567  ; clk_div:divider|tick_count[4]  ; clk_div:divider|tick_count[18] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.788      ;
+; 4.575  ; clk_div:divider|tick_count[4]  ; clk_div:divider|tick_count[19] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.796      ;
+; 4.579  ; clk_div:divider|tick_count[25] ; clk_div:divider|tick_count[6]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.800      ;
+; 4.589  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[11] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.810      ;
+; 4.591  ; clk_div:divider|tick_count[0]  ; clk_div:divider|tick_count[12] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.812      ;
+; 4.595  ; clk_div:divider|tick_count[23] ; clk_div:divider|tick_count[18] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.816      ;
+; 4.603  ; clk_div:divider|tick_count[23] ; clk_div:divider|tick_count[19] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.824      ;
+; 4.708  ; clk_div:divider|tick_count[18] ; clk_div:divider|tick_count[13] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.929      ;
+; 4.720  ; clk_div:divider|tick_count[19] ; clk_div:divider|tick_count[11] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.941      ;
+; 4.722  ; clk_div:divider|tick_count[25] ; clk_div:divider|tick_count[14] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.943      ;
+; 4.722  ; clk_div:divider|tick_count[19] ; clk_div:divider|tick_count[12] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.943      ;
+; 4.723  ; clk_div:divider|tick_count[25] ; clk_div:divider|tick_count[21] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.944      ;
+; 4.725  ; clk_div:divider|tick_count[25] ; clk_div:divider|tick_count[24] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.946      ;
+; 4.727  ; clk_div:divider|tick_count[0]  ; clk_div:divider|clk_out        ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.948      ;
+; 4.727  ; clk_div:divider|tick_count[25] ; clk_div:divider|tick_count[16] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.948      ;
+; 4.731  ; clk_div:divider|tick_count[25] ; clk_div:divider|tick_count[20] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.952      ;
+; 4.732  ; clk_div:divider|tick_count[25] ; clk_div:divider|tick_count[22] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.953      ;
+; 4.734  ; clk_div:divider|tick_count[4]  ; clk_div:divider|tick_count[6]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.955      ;
+; 4.762  ; clk_div:divider|tick_count[23] ; clk_div:divider|tick_count[6]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.983      ;
+; 4.764  ; clk_div:divider|tick_count[25] ; clk_div:divider|clk_led        ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.985      ;
+; 4.769  ; clk_div:divider|tick_count[17] ; clk_div:divider|tick_count[17] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 4.990      ;
+; 4.831  ; clk_div:divider|tick_count[27] ; clk_div:divider|tick_count[30] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.052      ;
+; 4.847  ; clk_div:divider|tick_count[2]  ; clk_div:divider|tick_count[5]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.068      ;
+; 4.858  ; clk_div:divider|tick_count[19] ; clk_div:divider|clk_out        ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.079      ;
+; 4.871  ; clk_div:divider|tick_count[18] ; clk_div:divider|tick_count[11] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.092      ;
+; 4.873  ; clk_div:divider|tick_count[18] ; clk_div:divider|tick_count[12] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.094      ;
+; 4.877  ; clk_div:divider|tick_count[4]  ; clk_div:divider|tick_count[14] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.098      ;
+; 4.878  ; clk_div:divider|tick_count[4]  ; clk_div:divider|tick_count[21] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.099      ;
+; 4.880  ; clk_div:divider|tick_count[4]  ; clk_div:divider|tick_count[24] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.101      ;
+; 4.882  ; clk_div:divider|tick_count[4]  ; clk_div:divider|tick_count[16] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.103      ;
+; 4.886  ; clk_div:divider|tick_count[4]  ; clk_div:divider|tick_count[20] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.107      ;
+; 4.887  ; clk_div:divider|tick_count[4]  ; clk_div:divider|tick_count[22] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.108      ;
+; 4.905  ; clk_div:divider|tick_count[23] ; clk_div:divider|tick_count[14] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.126      ;
+; 4.906  ; clk_div:divider|tick_count[23] ; clk_div:divider|tick_count[21] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.127      ;
+; 4.908  ; clk_div:divider|tick_count[23] ; clk_div:divider|tick_count[24] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.129      ;
+; 4.910  ; clk_div:divider|tick_count[23] ; clk_div:divider|tick_count[16] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.131      ;
+; 4.912  ; clk_div:divider|tick_count[5]  ; clk_div:divider|tick_count[18] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.133      ;
+; 4.914  ; clk_div:divider|tick_count[23] ; clk_div:divider|tick_count[20] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.135      ;
+; 4.915  ; clk_div:divider|tick_count[23] ; clk_div:divider|tick_count[22] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.136      ;
+; 4.919  ; clk_div:divider|tick_count[4]  ; clk_div:divider|clk_led        ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.140      ;
+; 4.920  ; clk_div:divider|tick_count[5]  ; clk_div:divider|tick_count[19] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.141      ;
+; 4.947  ; clk_div:divider|tick_count[23] ; clk_div:divider|clk_led        ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.168      ;
+; 4.950  ; clk_div:divider|tick_count[2]  ; clk_div:divider|tick_count[3]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.171      ;
+; 4.960  ; clk_div:divider|tick_count[1]  ; clk_div:divider|tick_count[5]  ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.181      ;
+; 4.978  ; clk_div:divider|tick_count[15] ; clk_div:divider|tick_count[15] ; clk_in                  ; clk_in      ; 0.000        ; 0.000      ; 5.199      ;
++--------+--------------------------------+--------------------------------+-------------------------+-------------+--------------+------------+------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Hold: 'clk_div:divider|clk_out'                                                                                                                                              ;
++-------+------------------------------------+------------------------------------+-------------------------+-------------------------+--------------+------------+------------+
+; Slack ; From Node                          ; To Node                            ; Launch Clock            ; Latch Clock             ; Relationship ; Clock Skew ; Data Delay ;
++-------+------------------------------------+------------------------------------+-------------------------+-------------------------+--------------+------------+------------+
+; 1.639 ; seq_1101_no:sequential|currState~0 ; seq_1101_no:sequential|currState~0 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 0.000        ; 0.000      ; 1.860      ;
+; 1.688 ; seq_1101_no:sequential|currState~2 ; seq_1101_no:sequential|currState~1 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 0.000        ; 0.000      ; 1.909      ;
+; 1.693 ; seq_1101_no:sequential|currState~2 ; seq_1101_no:sequential|out         ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 0.000        ; 0.000      ; 1.914      ;
+; 1.955 ; seq_1101_no:sequential|out         ; seq_1101_no:sequential|currState~1 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 0.000        ; 0.000      ; 2.176      ;
+; 1.957 ; seq_1101_no:sequential|currState~1 ; seq_1101_no:sequential|currState~2 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 0.000        ; 0.000      ; 2.178      ;
+; 1.963 ; seq_1101_no:sequential|currState~1 ; seq_1101_no:sequential|currState~0 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 0.000        ; 0.000      ; 2.184      ;
+; 1.964 ; seq_1101_no:sequential|currState~1 ; seq_1101_no:sequential|currState~4 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 0.000        ; 0.000      ; 2.185      ;
+; 2.142 ; seq_1101_no:sequential|currState~4 ; seq_1101_no:sequential|currState~1 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 0.000        ; 0.000      ; 2.363      ;
+; 2.160 ; seq_1101_no:sequential|currState~2 ; seq_1101_no:sequential|currState~0 ; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 0.000        ; 0.000      ; 2.381      ;
++-------+------------------------------------+------------------------------------+-------------------------+-------------------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------+
+; Setup Transfers                                                                               ;
++-------------------------+-------------------------+----------+----------+----------+----------+
+; From Clock              ; To Clock                ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++-------------------------+-------------------------+----------+----------+----------+----------+
+; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 9        ; 0        ; 0        ; 0        ;
+; clk_div:divider|clk_out ; clk_in                  ; 2        ; 2        ; 0        ; 0        ;
+; clk_in                  ; clk_in                  ; 1360     ; 0        ; 0        ; 0        ;
++-------------------------+-------------------------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-----------------------------------------------------------------------------------------------+
+; Hold Transfers                                                                                ;
++-------------------------+-------------------------+----------+----------+----------+----------+
+; From Clock              ; To Clock                ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++-------------------------+-------------------------+----------+----------+----------+----------+
+; clk_div:divider|clk_out ; clk_div:divider|clk_out ; 9        ; 0        ; 0        ; 0        ;
+; clk_div:divider|clk_out ; clk_in                  ; 2        ; 2        ; 0        ; 0        ;
+; clk_in                  ; clk_in                  ; 1360     ; 0        ; 0        ; 0        ;
++-------------------------+-------------------------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No non-DPA dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths Summary                    ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 2     ; 2    ;
+; Unconstrained Input Port Paths  ; 10    ; 10   ;
+; Unconstrained Output Ports      ; 9     ; 9    ;
+; Unconstrained Output Port Paths ; 27    ; 27   ;
++---------------------------------+-------+------+
+
+
++------------------------------------------------------------------------+
+; Clock Status Summary                                                   ;
++-------------------------+-------------------------+------+-------------+
+; Target                  ; Clock                   ; Type ; Status      ;
++-------------------------+-------------------------+------+-------------+
+; clk_div:divider|clk_out ; clk_div:divider|clk_out ; Base ; Constrained ;
+; clk_in                  ; clk_in                  ; Base ; Constrained ;
++-------------------------+-------------------------+------+-------------+
+
+
++---------------------------------------------------------------------------------------------------+
+; Unconstrained Input Ports                                                                         ;
++------------+--------------------------------------------------------------------------------------+
+; Input Port ; Comment                                                                              ;
++------------+--------------------------------------------------------------------------------------+
+; in         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; rst        ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
++------------+--------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------+
+; Unconstrained Output Ports                                                                          ;
++-------------+---------------------------------------------------------------------------------------+
+; Output Port ; Comment                                                                               ;
++-------------+---------------------------------------------------------------------------------------+
+; clk_led     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[0]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[1]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[2]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[3]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[4]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[5]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[6]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; out         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
++-------------+---------------------------------------------------------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------+
+; Unconstrained Input Ports                                                                         ;
++------------+--------------------------------------------------------------------------------------+
+; Input Port ; Comment                                                                              ;
++------------+--------------------------------------------------------------------------------------+
+; in         ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; rst        ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
++------------+--------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------+
+; Unconstrained Output Ports                                                                          ;
++-------------+---------------------------------------------------------------------------------------+
+; Output Port ; Comment                                                                               ;
++-------------+---------------------------------------------------------------------------------------+
+; clk_led     ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[0]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[1]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[2]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[3]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[4]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[5]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; hex[6]      ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; out         ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
++-------------+---------------------------------------------------------------------------------------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Processing started: Tue May  5 10:27:30 2026
+Info: Command: quartus_sta top_seq_1101_no -c top_seq_1101_no
+Info: qsta_default_script.tcl version: #1
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 16 of the 16 processors detected
+Info (21077): Low junction temperature is -40 degrees C
+Info (21077): High junction temperature is 100 degrees C
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'top_seq_1101_no.sdc'. A Synopsys Design Constraints File is required by the Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332105): Deriving Clocks
+    Info (332105): create_clock -period 1.000 -name clk_div:divider|clk_out clk_div:divider|clk_out
+    Info (332105): create_clock -period 1.000 -name clk_in clk_in
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Can't run Report Timing Closure Recommendations. The current device family is not supported.
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -8.162
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -8.162            -236.627 clk_in 
+    Info (332119):    -1.714              -7.686 clk_div:divider|clk_out 
+Info (332146): Worst-case hold slack is -1.816
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -1.816              -3.176 clk_in 
+    Info (332119):     1.639               0.000 clk_div:divider|clk_out 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -2.289
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -2.289              -2.289 clk_in 
+    Info (332119):     0.234               0.000 clk_div:divider|clk_out 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 3 warnings
+    Info: Peak virtual memory: 4698 megabytes
+    Info: Processing ended: Tue May  5 10:27:30 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+
+

@@ -1,0 +1,30 @@
+module testbench;
+	reg in;
+	reg clk;
+	reg rst;
+	wire out;
+	wire[2:0] state;
+	
+	top_seq_1101_no dut(out, state, in, clk, rst);
+	
+	initial clk = 0; // set initial value of clock to zero
+	always #1 clk = ~clk;
+	
+	// test block
+	initial begin
+		rst=0; in=1; #4;
+		rst=1; in=1; #2; // set reset to 1 here
+		in=1; #2;
+		in=0; #2;
+		in=1; #2;
+		
+		in=1; #2;
+		in=1; #2;
+		in=0; #2;
+		in=1; #2;
+		
+		in=0; #2;
+		
+	end
+
+endmodule

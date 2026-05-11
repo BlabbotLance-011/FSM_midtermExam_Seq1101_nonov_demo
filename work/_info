@@ -1,0 +1,126 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/ACER/Desktop/programming/school/Logic Circuits 2/files i might need
+vbcd_2digit
+Z0 !s110 1777947684
+!i10b 1
+!s100 Fc=]dHM^aiYeM<]YJlc?41
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I>HCla]01m1RHL]V^7Fe0L0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no
+w1777947053
+8C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/bcd_2digit.v
+FC:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/bcd_2digit.v
+!i122 17
+Z4 L0 1 19
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1777947684.000000
+!s107 C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/bcd_2digit.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/bcd_2digit.v|
+!i113 1
+Z7 o-work work
+Z8 tCvgOpt 0
+vclk_div
+R0
+!i10b 1
+!s100 ^U766YkMV1M>J:RZ2z99]2
+R1
+IfO4Sk]GS_^JVk3UBPX8aC1
+R2
+R3
+w1777863060
+8C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/clk_div.v
+FC:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/clk_div.v
+!i122 18
+L0 1 21
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/clk_div.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/clk_div.v|
+!i113 1
+R7
+R8
+vseq_1101_no
+R0
+!i10b 1
+!s100 F>=cT8cCV9b^ibbH^^z_B2
+R1
+I03b>h:g@`0Sd>:T;n__7Q1
+R2
+R3
+w1777944903
+8C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/seq_1101_no.v
+FC:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/seq_1101_no.v
+!i122 19
+L0 1 66
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/seq_1101_no.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/seq_1101_no.v|
+!i113 1
+R7
+R8
+vtestbench
+R0
+!i10b 1
+!s100 JK>8H9XCzTjXHV^VB?bGT2
+R1
+Ij>Gn7ENdP`RL59WW:NJEW3
+R2
+R3
+w1777947495
+8C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/testbench.v
+FC:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/testbench.v
+!i122 20
+L0 1 30
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/testbench.v|
+!i113 1
+R7
+R8
+vtop_seq_1101_no
+R0
+!i10b 1
+!s100 h:kiNCTgWFVb?V[HT4JVN0
+R1
+Ig7NXQ;28Lf:<Z4fGc0Slj1
+R2
+R3
+w1777947653
+8C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/top_seq_1101_no.v
+FC:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/top_seq_1101_no.v
+!i122 21
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/top_seq_1101_no.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/top_seq_1101_no.v|
+!i113 1
+R7
+R8

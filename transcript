@@ -1,0 +1,19 @@
+# Compile of bcd_2digit.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of seq_1101_no.v was successful.
+# Compile of testbench.v was successful.
+# Compile of top_seq_1101_no.v was successful.
+# 5 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 10:21:29 on May 05,2026
+# Loading work.testbench
+# Loading work.top_seq_1101_no
+# Loading work.seq_1101_no
+# Loading work.bcd_2digit
+# ** Fatal: (vsim-3365) Too many port connections. Expected 6, found 7.
+#    Time: 0 ps  Iteration: 0  Instance: /testbench/dut File: C:/Users/ACER/Desktop/programming/school/Logic Circuits 2/quartus/top_seq_1101_no/testbench.v Line: 17
+# FATAL ERROR while loading design
+# Error loading design
+# End time: 10:21:29 on May 05,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 2

@@ -1,0 +1,29 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Setup 'clk_in'
+Slack : -8.162
+TNS   : -236.627
+
+Type  : Setup 'clk_div:divider|clk_out'
+Slack : -1.714
+TNS   : -7.686
+
+Type  : Hold 'clk_in'
+Slack : -1.816
+TNS   : -3.176
+
+Type  : Hold 'clk_div:divider|clk_out'
+Slack : 1.639
+TNS   : 0.000
+
+Type  : Minimum Pulse Width 'clk_in'
+Slack : -2.289
+TNS   : -2.289
+
+Type  : Minimum Pulse Width 'clk_div:divider|clk_out'
+Slack : 0.234
+TNS   : 0.000
+
+------------------------------------------------------------
